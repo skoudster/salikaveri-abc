@@ -12,7 +12,9 @@
         "legs",
         "core"
       ],
-      "impact": "high"
+      "impact": "high",
+      "equipment": "Ei välineitä",
+      "space": "Vapaa lattiatila"
     },
     {
       "id": "broad-jump",
@@ -24,7 +26,9 @@
         "legs",
         "core"
       ],
-      "impact": "high"
+      "impact": "high",
+      "equipment": "Ei välineitä",
+      "space": "Vapaa lattiatila"
     },
     {
       "id": "lateral-bound",
@@ -36,7 +40,9 @@
         "legs",
         "core"
       ],
-      "impact": "high"
+      "impact": "high",
+      "equipment": "Ei välineitä",
+      "space": "Vapaa lattiatila"
     },
     {
       "id": "medball-chest",
@@ -49,7 +55,9 @@
         "shoulders",
         "arms"
       ],
-      "impact": "low"
+      "impact": "low",
+      "equipment": "Kuntopallo",
+      "space": "Heittoon soveltuva seinä ja vapaa alue"
     },
     {
       "id": "box-jump",
@@ -61,7 +69,9 @@
         "legs",
         "core"
       ],
-      "impact": "high"
+      "impact": "high",
+      "equipment": "Tukeva koroke",
+      "space": "Vapaa laskeutumisalue"
     },
     {
       "id": "medball-rotation",
@@ -73,7 +83,38 @@
         "core",
         "shoulders"
       ],
-      "impact": "low"
+      "impact": "low",
+      "equipment": "Kuntopallo",
+      "space": "Heittoon soveltuva seinä ja vapaa alue"
+    },
+    {
+      "id": "fast-squat",
+      "name": "Nopea kyykky ilman hyppyä",
+      "dose": "3 × 5",
+      "instructions": "Laskeudu hallitusti ja nouse terävästi päkiöille nousematta. Palauta rauhassa.",
+      "muscleGroups": [
+        "legs",
+        "core"
+      ],
+      "impact": "low",
+      "priority": 1,
+      "equipment": "Ei välineitä",
+      "space": "Seisomatila"
+    },
+    {
+      "id": "fast-wall-push",
+      "name": "Nopea seinäpunnerrus",
+      "dose": "3 × 5",
+      "instructions": "Punnerra seinästä terävästi kädet seinässä. Pidä vartalo suorana ja palauta rauhassa.",
+      "muscleGroups": [
+        "chest",
+        "arms",
+        "shoulders"
+      ],
+      "impact": "low",
+      "priority": 1,
+      "equipment": "Seinä",
+      "space": "Seisomatila"
     }
   ]
 }

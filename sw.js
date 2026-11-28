@@ -1,4 +1,4 @@
-const CACHE='salikaveri-abc-v2.3.1';
+const CACHE='salikaveri-abc-v2.4.0';
 const ASSETS=['./','./index.html','./app.js','./style.css','./program.json','./mobility.json','./explosive.json','./manifest.webmanifest','./icon.svg'];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)));

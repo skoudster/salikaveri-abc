@@ -113,3 +113,6 @@
 /* v2.3.1: palautteen viestikenttä käyttää koko kortin leveyden */
 #feedback-message{display:block;width:100%;max-width:100%;min-width:0;min-height:130px;box-sizing:border-box;resize:vertical;background:#0d1729;color:#edf4ff;border:1px solid #3b4e68;border-radius:10px;padding:12px;font:inherit;font-size:16px;line-height:1.45}
 #feedback-message:focus{outline:2px solid #76e2b7;outline-offset:1px}
+
+/* v2.4.0 */
+.rir-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.rir-row label{font-size:12px;display:flex;align-items:center;gap:4px}.rir-row select{width:auto;padding:6px}.edit-set{display:grid;grid-template-columns:40px repeat(3,minmax(0,1fr));gap:6px;align-items:end;margin:8px 0}.edit-set label{font-size:12px;min-width:0}.edit-set input:not([type=checkbox]){width:100%;min-width:0;padding:8px}.heat-bodies{display:flex;justify-content:center;gap:18px;margin:12px 0}.heat-bodies div{width:40%;max-width:145px;text-align:center}.heat-bodies svg{width:100%;height:auto;display:block}.heat-bodies small{color:#94a5bc}details summary{cursor:pointer;font-weight:600;padding:8px 0}

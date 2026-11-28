@@ -9,7 +9,9 @@
       "instructions": "Alkuasento: Mene toispolviseisontaan: toinen polvi lattialla, toinen jalka edessä ja jalkapohja maassa. Pidä ylävartalo pystyssä. Liike: Jännitä takimmaisen jalan pakaraa ja siirrä lantiota muutama sentti eteenpäin, kunnes tunnet venytyksen takimmaisen jalan lonkan etuosassa. Älä notkista alaselkää. Pidä 45 sekuntia ja vaihda puolta.",
       "muscleGroups": [
         "legs"
-      ]
+      ],
+      "equipment": "Ei välineitä",
+      "space": "Vapaa lattiatila"
     },
     {
       "id": "thoracic-open-book",
@@ -19,7 +21,9 @@
       "muscleGroups": [
         "back",
         "shoulders"
-      ]
+      ],
+      "equipment": "Ei välineitä",
+      "space": "Vapaa lattiatila"
     },
     {
       "id": "chest-doorway",
@@ -29,7 +33,9 @@
       "muscleGroups": [
         "chest",
         "shoulders"
-      ]
+      ],
+      "equipment": "Oviaukko tai tuki",
+      "space": "Seisomatila"
     },
     {
       "id": "hamstring-dynamic",
@@ -38,7 +44,9 @@
       "instructions": "Alkuasento: Istu lattialla selkä mahdollisimman suorana. Koukista toinen polvi ja pidä jalkapohja lattiassa; ojenna toinen jalka eteen kantapää lattialla. Liike: Kallistu lonkista hieman eteen kohti ojennettua jalkaa selkä pitkänä, kunnes takareidessä tuntuu kevyt venytys. Nouse takaisin pystympään. Tee 8 rauhallista toistoa ja vaihda jalkaa. Älä pyöristä selkää väkisin tai nykytä.",
       "muscleGroups": [
         "legs"
-      ]
+      ],
+      "equipment": "Ei välineitä",
+      "space": "Vapaa lattiatila"
     },
     {
       "id": "child-pose-side",
@@ -48,7 +56,9 @@
       "muscleGroups": [
         "back",
         "shoulders"
-      ]
+      ],
+      "equipment": "Ei välineitä",
+      "space": "Vapaa lattiatila"
     },
     {
       "id": "wall-slide",
@@ -58,7 +68,9 @@
       "muscleGroups": [
         "shoulders",
         "back"
-      ]
+      ],
+      "equipment": "Seinä",
+      "space": "Seisomatila"
     },
     {
       "id": "hip-90-90",
@@ -67,7 +79,9 @@
       "instructions": "Alkuasento: Istu lattialla, polvet koukussa ja jalkapohjat lattialla hieman lantiota leveämmällä. Tue käsillä lattiaan vartalon taakse. Liike: Kallista molempia polvia hitaasti oikealle, kunnes jalat ovat suunnilleen 90/90-asennossa: toinen reisi edessä ja toinen sivulla. Nosta polvet keskelle ja laske vasemmalle. Pidä liike hallittuna ja tee 6 kertaa kummallekin puolelle.",
       "muscleGroups": [
         "legs"
-      ]
+      ],
+      "equipment": "Ei välineitä",
+      "space": "Vapaa lattiatila"
     },
     {
       "id": "glute-figure-four",
@@ -76,7 +90,9 @@
       "instructions": "Alkuasento: Makaa selälläsi polvet koukussa ja jalkapohjat lattialla. Aseta oikea nilkka vasemman reiden päälle lähelle polvea, jolloin jalat muodostavat numeron 4. Liike: Tartu vasemman reiden takaa ja vedä reittä varovasti kohti rintaa. Tunne venytys oikeassa pakarassa. Pidä 30 sekuntia ja vaihda puolta.",
       "muscleGroups": [
         "legs"
-      ]
+      ],
+      "equipment": "Ei välineitä",
+      "space": "Vapaa lattiatila"
     },
     {
       "id": "thoracic-extension",
@@ -86,7 +102,32 @@
       "muscleGroups": [
         "back",
         "shoulders"
-      ]
+      ],
+      "equipment": "Ei välineitä",
+      "space": "Vapaa lattiatila"
+    },
+    {
+      "id": "ankle-rock",
+      "name": "Nilkan liikkuvuus",
+      "dose": "8 / puoli",
+      "instructions": "Seiso askelkyykyssä. Vie etummaista polvea rauhallisesti varpaiden suuntaan kantapää maassa. Palaa alkuun.",
+      "muscleGroups": [
+        "legs"
+      ],
+      "equipment": "Ei välineitä",
+      "space": "Seisomatila"
+    },
+    {
+      "id": "standing-rotation",
+      "name": "Rintarangan kierto seisten",
+      "dose": "6 / puoli",
+      "instructions": "Seiso jalat lantion leveydellä, kädet rinnalla. Kierrä ylävartaloa rauhallisesti puolelta toiselle, lantio paikallaan.",
+      "muscleGroups": [
+        "back",
+        "core"
+      ],
+      "equipment": "Ei välineitä",
+      "space": "Seisomatila"
     }
   ]
 }
